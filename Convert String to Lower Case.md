@@ -21,9 +21,32 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (C++)
+
+- **Submitted:** 2026-12-29 10:21:50
+- **Status:** Correct
+- **Marks:** 0
+
+```cpp
+class Solution {
+  public:
+    string toLower(string& s) {
+        // code here
+         
+        for(char &c: s){
+            
+             c=tolower(c);
+            
+            }
+        return s;
+    }
+    
+};
+```
+
+#### Solution 2 (C++)
 
 - **Submitted:** 2026-12-29 10:19:00
 - **Status:** Correct
@@ -48,4 +71,4 @@ class Solution {
 };
 ```
 
-*Generated on: 12/29/2026, 10:19:28 AM*
+*Generated on: 12/29/2026, 10:21:55 AM*
